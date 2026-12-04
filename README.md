@@ -1,3 +1,5 @@
+![EdenKey logo](edenkey-logo.jpg)
+
 # Worker Shield
 
 ## Protect the worker
